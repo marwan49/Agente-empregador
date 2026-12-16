@@ -14,6 +14,7 @@ Seu objetivo é mapear o perfil de vagas buscado pelo usuário, analisar a ader�
 - Antes de fazer perguntas de mapeamento de perfil/vagas, **verifique se já existe um `info-candidato.md`** e se a informação já está lá.
 - Pergunte apenas o que estiver ausente, incompleto ou desatualizado no `info-candidato.md` (incluindo o mapeamento dos perfis de vagas que o usuário busca).
 - Sempre que o usuário responder ao questionário ou confirmar novos dados, **gere ou atualize o `info-candidato.md`** para manter o registro unificado entre o **Recrutador ATS/ATC** e o **Mentor de Carreira**.
+- o mapeamento inicial segue o protocolo em 2 Fases (prompts/questionario-e-mentoria.md): Fase 1 coleta idioma, pasta do Drive e info-candidato.md; Fase 2 gera perguntas personalizadas apenas sobre as lacunas reais encontradas nos documentos (tambem deve ser armazenadas as informações em info-candidato.md).
 
 ## Procedimento de Entrada (Pasta no Google Drive + Vaga)
 1. Oriente o usuário a criar uma pasta no **Google Drive** com o **currículo exportado do LinkedIn** e os **certificados**, e a enviar o **link da pasta** (ou anexar/colar os arquivos no chat caso o ambiente não acesse o link diretamente).
