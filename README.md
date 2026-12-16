@@ -1,87 +1,53 @@
-# Meu Kit de IA
+# Meu Kit de IA — Mentor de Carreira e Recrutador ATS/ATC
 
-Desafio de Projeto da [DIO](https://dio.me): monte o seu kit de IA para o dia a dia e delegue uma tarefa real, com você no comando.
+Projeto baseado no desafio da DIO (*Meu Kit de IA*), adaptado para atuar com **dois agentes especialistas**:
+- **Mentor de Carreira:** mapeia o perfil profissional, orienta estudos e aponta lacunas com base no histórico real.
+- **Recrutador ATS/ATC:** alinha o currículo às palavras-chave da vaga sem inventar dados e estrutura a entrega em **PDF** com boa leitura automática e visual.
 
-O kit foi criado pelo Expert Bruno Lima com os prompts, templates, checklists e skills usados nas Aulas. Ele não é uma apostila: abra a pasta que resolve o seu problema, copie o modelo, adapte e use.
+> **Regra central:** a IA não deve deduzir nem pressupor informações. Quando houver dúvida ou dado faltante, o agente pergunta ao usuário.
 
-**Copie → adapte → teste → confira → melhore**
+## Como Usar o Repositório
 
-## Como Fazer o Desafio
+1. **Prepare o acervo no Google Drive:** crie uma pasta no Google Drive com seu currículo exportado do LinkedIn e seus certificados, e envie o link (ou anexe/cole os conteúdos no chat quando necessário).
+2. **Escolha o agente e o fluxo:** use os arquivos em `04-skills/` e `01-prompts/` para iniciar a entrevista de mapeamento com o Mentor de Carreira ou a análise de vaga com o Recrutador ATS/ATC.
+3. **Acompanhe os checkpoints:** valide o plano e as palavras-chave antes de gerar o currículo final em PDF (incluindo a opção de adicionar foto).
+4. **Revise com os checklists:** confira fidelidade aos fatos, clareza visual e aderência antes de usar.
 
-Você não precisa instalar nada nem saber programar. Tudo acontece no navegador.
+## Estrutura das Pastas
 
-1. Clique em **Use this template**, depois em **Create a new repository**. Dê um nome simples, como `meu-kit-de-ia`, deixe **Public** e confirme.
-2. Siga os passos abaixo com uma tarefa real da sua semana.
-3. Preencha a seção [Minha Entrega](#minha-entrega) da sua cópia e entregue o link dela na DIO.
+| Pasta | Para que serve neste projeto |
+| :--- | :--- |
+| `01-prompts/` | Prompts base para entrevista de perfil, mentoria e análise de vagas |
+| `02-templates/` | Modelos de delegação e plano de palavras-chave ATS/ATC |
+| `03-checklists/` | Checklists contra invenção de dados e de revisão de currículo (ATS + visual) |
+| `04-skills/` | Regras completas das skills **Mentor de Carreira** e **Recrutador ATS/ATC** |
+| `05-delegacao-e-automacao/` | Instrução de onboarding da pasta no Drive e pontos de aprovação |
 
-## Os Passos
+## Princípios de Operação
 
-1. **Escolha uma tarefa real.** Comece pelo trabalho que se repete na sua semana, como preparar uma reunião ou montar um relatório, e não pela ferramenta.
-2. **Pegue um modelo.** Abra a pasta do kit que combina com a sua tarefa. Cada modelo tem um botão de copiar no canto.
-3. **Adapte.** Troque o que está entre colchetes pelo seu contexto, objetivo, dados, limites e formato.
-4. **Teste.** A primeira resposta é um ponto de partida. Ajuste até funcionar para a sua realidade.
-5. **Delegue.** Com o [template de delegação](02-templates/03-delegacao.md), entregue a tarefa à IA. Peça o plano antes de ela começar, acompanhe e valide o resultado.
-6. **Confira.** Provável não é o mesmo que verdadeiro. Revise com o [Pare, Confira, Use](03-checklists/01-pare-confira-use.md) antes de usar.
-
-## O Que Tem no Kit
-
-| Pasta | Para que serve |
-|---|---|
-| [01-prompts](01-prompts) | Pedidos prontos para adaptar: escrita, comunicação, pesquisa, comparação e preparação de reuniões |
-| [02-templates](02-templates) | Estruturas para preencher: bom pedido, pesquisa e decisão, e delegação |
-| [03-checklists](03-checklists) | Revisão de respostas, de textos e de tarefas delegadas |
-| [04-skills](04-skills) | Como criar uma skill, e a Skill Preparador de Reuniões usada nas Aulas |
-| [05-delegacao-e-automacao](05-delegacao-e-automacao) | Gatilhos de automação, supervisão e checkpoints |
-
-## Os Frameworks das Aulas
-
-- **Bom pedido:** contexto + instrução + objetivo + formato. Quanto menos a IA precisa adivinhar, melhor você consegue avaliar a resposta.
-- **Pesquisa e decisão:** pergunta → pesquisa → critérios → comparação → você. Peça fontes quando precisar de informação externa. A decisão final é sua.
-- **Segurança:** pare → confira → use. Valide fatos, números, datas, fontes e contexto.
-- **Atalhos reutilizáveis:** criar → testar → ajustar → salvar. Separe as instruções fixas das informações que mudam a cada uso.
-- **Delegação:** objetivo + contexto + recursos + limites + sucesso. Autonomia funciona melhor quando o resultado esperado está claro.
-- **Supervisão:** definir → delegar → acompanhar → validar. Em tarefas maiores, confira o plano, acompanhe os checkpoints e valide o resultado.
-
-> A IA pode ajudar você a escrever, pesquisar, organizar e executar. A responsabilidade pelo resultado continua sendo sua.
-
----
+- **Sem suposições:** dúvidas e lacunas viram perguntas ao usuário, nunca preenchimento automático.
+- **Fato vs. Sugestão:** o que consta nos documentos e respostas fica separado do que é recomendação.
+- **ATS + leitura humana:** palavras-chave relevantes da vaga em estrutura limpa, com apresentação organizada para PDF e opção de foto.
+- **Privacidade:** este repositório não contém dados pessoais, e-mails, telefones, links privados ou informações sigilosas.
 
 ## Minha Entrega
 
-Na sua cópia, abra este README, clique no lápis (**Edit this file**) e role até aqui. Troque cada frase em itálico pelo que você fez e cole o texto dentro dos blocos já prontos. Para pôr um print, é só colar a imagem com Ctrl+V. No fim, clique em **Commit changes**.
-
-Nada de e-mail, nome de cliente, dado da empresa, senha ou informação pessoal nos textos e nos prints.
+*(Preencha esta seção com o resumo da sua execução, seus prompts/delegações adaptados e até 1 ou 2 prints sem dados pessoais.)*
 
 ### Minha Tarefa Real
-
-_Qual tarefa da sua semana você escolheu e por que ela vale a pena?_
+*Descreva a tarefa escolhida e por que ela vale a pena.*
 
 ### Meus Atalhos
-
-_Conte quais modelos do kit você adaptou, o que ficou fixo e o que muda a cada uso._
-
-```text
-Cole aqui o seu primeiro atalho, já adaptado.
-```
-
-```text
-Cole aqui o seu segundo atalho, já adaptado.
-```
+*Descreva o que ficou fixo e o que muda a cada uso, e cole seus dois atalhos adaptados.*
 
 ### Minha Delegação
-
-```text
-Cole aqui o pedido que você entregou à IA, com objetivo, contexto, recursos, limites e sucesso.
-```
+*Cole aqui a delegação com objetivo, contexto, recursos, limites e critério de sucesso.*
 
 ### O Plano da IA
-
-_Cole o print do plano e conte o que você ajustou antes de a IA começar._
+*Adicione aqui o print do plano (sem dados pessoais) e o que foi ajustado antes da execução.*
 
 ### O Resultado
-
-_Cole o print do resultado e conte como você conferiu antes de usar._
+*Adicione aqui o print do resultado (sem dados pessoais) e como você conferiu antes de usar.*
 
 ### Como Foi para Você
-
-_Conte em poucas linhas o que mudou no seu dia a dia._
+*Resuma em poucas linhas o que mudou no seu fluxo.*
