@@ -46,13 +46,16 @@ As duas skills principais — **Mentor de Carreira** e **Recrutador Especialista
 - **Critério de sucesso:** `info-candidato.md` criado e corrigido sem divergências, plano de palavras-chave validado antes da entrega, currículo final exportado em PDF linear compatível com ATS e apresentação visual sóbria, e direcionamento claro de posicionamento para a entrevista.
 
 ### O Plano da IA
-Antes de gerar o currículo final, o agente seguiu o protocolo em etapas: primeiro leu todos os arquivos do kit e da pasta de documentos no Drive, apontou divergências encontradas (como datas de formação e certificações não oficiais) e conduziu uma entrevista objetiva de 6 perguntas para fechar as lacunas sem deduzir nada. Em seguida, apresentou o **Checkpoint 3 (Plano de Palavras-Chave e Estrutura)** para aprovação, já com o `info-candidato.md` atualizado e consolidado.
+Antes de gerar o currículo final, o agente (skill recrutador) seguiu o protocolo em etapas: primeiro leu todos os arquivos do kit e da pasta de documentos no Drive, apontou divergências encontradas (como datas de formação e certificações não oficiais) e conduziu uma entrevista objetiva de 6 perguntas para fechar as lacunas sem deduzir nada. Em seguida, apresentou o **Checkpoint 3 (Plano de Palavras-Chave e Estrutura)** para aprovação, já com o `info-candidato.md` atualizado e consolidado.
 
 Os principais ajustes que fiz antes da execução final foram:
 - Corrigir datas da formação acadêmica e remover certificações que não eram oficiais.
 - Definir o foco de atuação (Desenvolvimento, IA e Automação, descartando redes/segurança/infra) e separar a stack principal da secundária.
 - Restringir os dados exibidos no currículo (sem foto, sem pretensão salarial e mantendo apenas informações essenciais).
 - Solicitar que o PDF não ficasse visualmente "cru" ou todo branco, mantendo a compatibilidade com leitura automática (coluna única e texto selecionável).
+
+Já o Mentor de Carreira me guiou sobre qual deveria ser o meu foco na entrevista, partindo do histórico consolidado no info-candidato.md para mapear o que já era fato e o que ainda precisava de atenção. Ele apontou lacunas em aberto — como a falta de experiência formal em testes/QA, a definição do modelo de trabalho e o registro final no info-candidato.md — e propôs um fio condutor unificando desenvolvimento, automação, IA com base na minha vivência prática, além de orientar como me posicionar entre vagas júnior e programas de trainee com job rotation antes de avançar para a simulação da conversa.
+<img width="658" height="225" alt="image" src="https://github.com/user-attachments/assets/d2d874bc-6728-4454-b228-4029e57311fa" />
 
 ### O Resultado
 Consegui executar o agente diretamente no Gemini com integração ao Google Drive. Criei a pasta contendo o projeto `Agente-empregador` e solicitei a execução da skill **Recrutador ATS / ATC**. Conforme esperado, a IA leu o acervo, identificou as divergências, atualizou o `info-candidato.md`, validou o plano e gerou o currículo final em PDF (`layout` linear em coluna única, títulos padrão, palavras-chave alinhadas e visual sóbrio em azul-marinho e grafite).
