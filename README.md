@@ -32,22 +32,35 @@ Projeto baseado no desafio da DIO (*Meu Kit de IA*), adaptado para atuar com **d
 
 ## Minha Entrega
 
-*(Preencha esta seção com o resumo da sua execução, seus prompts/delegações adaptados e até 1 ou 2 prints sem dados pessoais.)*
-
 ### Minha Tarefa Real
-*Descreva a tarefa escolhida e por que ela vale a pena.*
+O meu objetivo foi criar agentes de IA capazes de auxiliar um candidato a adaptar currículos para vagas específicas, sem que fossem descartados por softwares de triagem automática (ATS), além de oferecer mentoria com dicas para entrevistas, plano de carreira e sugestões de conteúdos para estudar. Durante o processo, senti falta de uma 3ª skill voltada para a busca automatizada de vagas e decidi evoluir a ideia: adicionei uma nova instrução (ainda fora do repositório) para que os agentes também analisem as vagas compartilhadas pelo usuário, usando essas informações para complementar o currículo, gerar novas metas de estudo e levantar perguntas que eu não havia pensado antes.
 
 ### Meus Atalhos
-*Descreva o que ficou fixo e o que muda a cada uso, e cole seus dois atalhos adaptados.*
+As duas skills principais — **Mentor de Carreira** e **Recrutador Especialista ATS / ATC** — são as que eu mais utilizo no fluxo. Já os checklists, templates e prompts funcionam como base de referência para a IA consultar durante a execução. Por exemplo, na hora de gerar o currículo, eu referencio o checklist de currículo em PDF e solicito que o agente complemente a análise com pesquisas quando necessário.
 
 ### Minha Delegação
-*Cole aqui a delegação com objetivo, contexto, recursos, limites e critério de sucesso.*
+- **Objetivo:** Mapear o perfil profissional a partir dos documentos no Google Drive, criar e manter atualizado o arquivo de memória compartilhada (`info-candidato.md`), gerar um currículo em PDF otimizado para ATS/ATC e com bom acabamento visual, e conduzir uma mentoria focada em preparação para entrevista.
+- **Contexto:** Uso integrado com o Google Drive, contendo a pasta do projeto (`Agente-empregador` com todas as skills, prompts, templates e checklists) e uma pasta separada com currículo exportado do LinkedIn, histórico acadêmico e certificados.
+- **Recursos:** Repositório do kit no Google Drive, pasta de documentos profissionais, arquivo `info-candidato.md` e cenário de entrevista com consultoria/headhunter para múltiplas frentes (Desenvolvimento, Automação, IA, Testes e abertura para vagas Júnior ou Trainee).
+- **Limites:** Regra de zero suposição e zero invenção (perguntar sempre que houver dúvida ou divergência nos dados); separar explicitamente **Fato** de **Sugestão**; respeitar a privacidade (sem foto, sem pretensão salarial e sem expor dados sensíveis no repositório); parar no checkpoint do plano antes de gerar o currículo final.
+- **Critério de sucesso:** `info-candidato.md` criado e corrigido sem divergências, plano de palavras-chave validado antes da entrega, currículo final exportado em PDF linear compatível com ATS e apresentação visual sóbria, e direcionamento claro de posicionamento para a entrevista.
 
 ### O Plano da IA
-*Adicione aqui o print do plano (sem dados pessoais) e o que foi ajustado antes da execução.*
+Antes de gerar o currículo final, o agente seguiu o protocolo em etapas: primeiro leu todos os arquivos do kit e da pasta de documentos no Drive, apontou divergências encontradas (como datas de formação e certificações não oficiais) e conduziu uma entrevista objetiva de 6 perguntas para fechar as lacunas sem deduzir nada. Em seguida, apresentou o **Checkpoint 3 (Plano de Palavras-Chave e Estrutura)** para aprovação, já com o `info-candidato.md` atualizado e consolidado.
+
+Os principais ajustes que fiz antes da execução final foram:
+- Corrigir datas da formação acadêmica e remover certificações que não eram oficiais.
+- Definir o foco de atuação (Desenvolvimento, IA e Automação, descartando redes/segurança/infra) e separar a stack principal da secundária.
+- Restringir os dados exibidos no currículo (sem foto, sem pretensão salarial e mantendo apenas informações essenciais).
+- Solicitar que o PDF não ficasse visualmente "cru" ou todo branco, mantendo a compatibilidade com leitura automática (coluna única e texto selecionável).
 
 ### O Resultado
-*Adicione aqui o print do resultado (sem dados pessoais) e como você conferiu antes de usar.*
+Consegui executar o agente diretamente no Gemini com integração ao Google Drive. Criei a pasta contendo o projeto `Agente-empregador` e solicitei a execução da skill **Recrutador ATS / ATC**. Conforme esperado, a IA leu o acervo, identificou as divergências, atualizou o `info-candidato.md`, validou o plano e gerou o currículo final em PDF (`layout` linear em coluna única, títulos padrão, palavras-chave alinhadas e visual sóbrio em azul-marinho e grafite).
+<img width="694" height="388" alt="image" src="https://github.com/user-attachments/assets/2793d63d-e421-4a35-804b-7ff571ce5e43" />
+
+Logo depois, ativei a skill **Mentor de Carreira** para testar um cenário real: um profissional com múltiplas áreas de interesse (IA, automação, desenvolvimento e testes) se preparando para uma entrevista com uma agência/consultoria que poderia indicá-lo para diversas vagas (tanto júnior quanto trainee com *job rotation*). O agente separou o que era fato do que era lacuna, apontou os pontos ainda em aberto (como modelo de trabalho preferido e atualização final do `info-candidato.md`) e propôs um eixo central para unificar o discurso na entrevista.
+
+<img width="721" height="293" alt="image" src="https://github.com/user-attachments/assets/3588adf5-0da5-4a03-8160-dd61f1fbceb6" />
 
 ### Como Foi para Você
-*Resuma em poucas linhas o que mudou no seu fluxo.*
+O fluxo mudou completamente a forma como eu uso IA para carreira. Em vez de pedir um currículo genérico e correr o risco de a IA inventar experiências ou ignorar filtros ATS, passei a ter um processo estruturado em que eu valido os fatos, respondo às lacunas reais e aprovo o plano antes do resultado final. A memória compartilhada no `info-candidato.md` evitou retrabalho entre o Recrutador e o Mentor de Carreira, tornando a preparação para vagas e entrevistas muito mais rápida, organizada e confiável.
